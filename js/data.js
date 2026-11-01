@@ -2507,8 +2507,8 @@ const SUBSIDIES = [
       "requires_employment_insurance": false
     },
     "apply_url": "https://www.yamagata-cci.or.jp/sogyo-ouen/",
-    "apply_method": "募集要領を確認のうえ、事業計画書等の必要書類を最寄りの商工会議所・商工会経由で提出する。",
-    "source_checked_at": "2026-07-29",
+    "apply_method": "募集要領を確認のうえ、事業計画書等の必要書類を最寄りの商工会議所・商工会経由で提出する。令和8年度の申請受付は6月19日で終了した。",
+    "source_checked_at": "2026-11-01",
     "priority": 3,
     "related_offers": [
       {
@@ -4545,8 +4545,8 @@ const SUBSIDIES = [
       "requires_employment_insurance": false
     },
     "apply_url": "https://ehime-cup.com/",
-    "apply_method": "特設サイトでキープエントリー登録後、メールで届く本エントリーフォームから応募する。",
-    "source_checked_at": "2026-07-29",
+    "apply_method": "特設サイトでキープエントリー登録後、メールで届く本エントリーフォームから応募する。2026年大会の応募は11月1日で締め切られた。",
+    "source_checked_at": "2026-11-01",
     "priority": 3,
     "related_offers": [
       {
@@ -5306,8 +5306,8 @@ const SUBSIDIES = [
       "requires_employment_insurance": false
     },
     "apply_url": "https://www.pref.miyazaki.lg.jp/shokoseisaku/shigoto/chushokigyo/20250422114116.html",
-    "apply_method": "宮崎県よろず支援拠点コーディネーターによる事前ブラッシュアップを経て、宮崎県産業振興機構へ応募書類を提出する。",
-    "source_checked_at": "2026-07-29",
+    "apply_method": "宮崎県よろず支援拠点コーディネーターによる事前ブラッシュアップを経て、宮崎県産業振興機構へ応募書類を提出する。令和8年度の公募はビジネスプランコンテスト事業(6月15日まで)・地域魅力度アップ事業(6月29日まで)とも受付を終了した。",
+    "source_checked_at": "2026-11-01",
     "priority": 2,
     "related_offers": [
       {
