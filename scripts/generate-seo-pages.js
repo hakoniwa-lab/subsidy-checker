@@ -617,6 +617,8 @@ function main() {
   }
 
   fs.writeFileSync(path.join(seidoDir, "index.html"), listPageHtml(SUBSIDIES), "utf8");
+  // HAKONIWA LAB 全ページ共通のツール一覧とパンくず。中身は ../site-nav/site-nav.html だけで管理している
+  require("child_process").execFileSync("python", [path.join(ROOT, "..", "site-nav", "site_nav.py"), seidoDir], { stdio: "inherit" });
   fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemapXml(SUBSIDIES), "utf8");
   fs.writeFileSync(path.join(ROOT, "robots.txt"), robotsTxt(), "utf8");
   fs.writeFileSync(path.join(ROOT, "js/seido-keep.js"), seidoKeepJs(), "utf8");
