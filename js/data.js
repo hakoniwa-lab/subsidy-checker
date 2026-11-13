@@ -8070,8 +8070,8 @@ const SUBSIDIES = [
     "priority": 1,
     "related_offers": [
       {
-        "label": "保険マンモスでFPに無料相談する",
-        "url": "https://px.a8.net/svt/ejp?a8mat=45DYA9+92V95E+5SIO+5YJRM",
+        "label": "保険の見直しなら【保険見直し本舗】",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4BCFNI+5PETQQ+5V54+5YJRM",
         "type": "affiliate"
       }
     ],
@@ -8116,8 +8116,8 @@ const SUBSIDIES = [
     "priority": 2,
     "related_offers": [
       {
-        "label": "保険マンモスでFPに無料相談する",
-        "url": "https://px.a8.net/svt/ejp?a8mat=45DYA9+92V95E+5SIO+5YJRM",
+        "label": "保険の見直しなら【保険見直し本舗】",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4BCFNI+5PETQQ+5V54+5YJRM",
         "type": "affiliate"
       }
     ],
@@ -8153,13 +8153,7 @@ const SUBSIDIES = [
     "apply_method": "居住する市区町村の担当窓口へ申請。",
     "source_checked_at": "2026-07-31",
     "priority": 2,
-    "related_offers": [
-      {
-        "label": "保険マンモスでFPに無料相談する",
-        "url": "https://px.a8.net/svt/ejp?a8mat=45DYA9+92V95E+5SIO+5YJRM",
-        "type": "affiliate"
-      }
-    ],
+    "related_offers": [],
     "related_subsidy_ids": []
   },
   {
@@ -8192,13 +8186,7 @@ const SUBSIDIES = [
     "apply_method": "居住する都道府県・指定都市の窓口(保健所等)へ申請。",
     "source_checked_at": "2026-07-31",
     "priority": 2,
-    "related_offers": [
-      {
-        "label": "保険マンモスでFPに無料相談する",
-        "url": "https://px.a8.net/svt/ejp?a8mat=45DYA9+92V95E+5SIO+5YJRM",
-        "type": "affiliate"
-      }
-    ],
+    "related_offers": [],
     "related_subsidy_ids": []
   },
   {
@@ -8234,8 +8222,8 @@ const SUBSIDIES = [
     "priority": 1,
     "related_offers": [
       {
-        "label": "保険マンモスでFPに無料相談する",
-        "url": "https://px.a8.net/svt/ejp?a8mat=45DYA9+92V95E+5SIO+5YJRM",
+        "label": "保険の見直しなら【保険見直し本舗】",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4BCFNI+5PETQQ+5V54+5YJRM",
         "type": "affiliate"
       }
     ],
@@ -8275,8 +8263,8 @@ const SUBSIDIES = [
     "priority": 3,
     "related_offers": [
       {
-        "label": "保険マンモスでFPに無料相談する",
-        "url": "https://px.a8.net/svt/ejp?a8mat=45DYA9+92V95E+5SIO+5YJRM",
+        "label": "保険の見直しなら【保険見直し本舗】",
+        "url": "https://px.a8.net/svt/ejp?a8mat=4BCFNI+5PETQQ+5V54+5YJRM",
         "type": "affiliate"
       }
     ],
