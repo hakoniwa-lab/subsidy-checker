@@ -32,7 +32,7 @@ const SUBSIDIES = [
     },
     "apply_url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html",
     "apply_method": "ハローワークで受給資格を確認し、講座修了日の翌日から1ヶ月以内に必要書類を添えてハローワークへ申請する。",
-    "source_checked_at": "2026-07-28",
+    "source_checked_at": "2026-11-27",
     "priority": 1,
     "related_offers": [
       {
@@ -48,11 +48,6 @@ const SUBSIDIES = [
       {
         "label": "ユーキャンの保育士講座（一般教育訓練給付の対象）",
         "url": "https://px.a8.net/svt/ejp?a8mat=4BCFNI+6PQ9N6+3WUK+61Z82",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -113,11 +108,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -175,11 +165,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -233,11 +218,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -404,11 +384,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -481,11 +456,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -552,11 +522,6 @@ const SUBSIDIES = [
       {
         "label": "ワークスタイリングでシェアオフィスを探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=45G21P+BNQVIQ+5SRK+5YJRM",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -683,11 +648,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -748,11 +708,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -810,11 +765,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -994,11 +944,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -1061,11 +1006,6 @@ const SUBSIDIES = [
       {
         "label": "0円バーチャルオフィスで副業・起業を支援",
         "url": "https://px.a8.net/svt/ejp?a8mat=455NVQ+15OMDU+4V0U+15PEXE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -1135,11 +1075,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -1188,11 +1123,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       }
     ],
@@ -1246,11 +1176,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -1366,11 +1291,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -1438,11 +1358,6 @@ const SUBSIDIES = [
       {
         "label": "0円バーチャルオフィスで副業・起業を支援",
         "url": "https://px.a8.net/svt/ejp?a8mat=455NVQ+15OMDU+4V0U+15PEXE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -1605,11 +1520,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -1722,11 +1632,6 @@ const SUBSIDIES = [
       {
         "label": "0円バーチャルオフィスで副業・起業を支援",
         "url": "https://px.a8.net/svt/ejp?a8mat=455NVQ+15OMDU+4V0U+15PEXE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -1859,11 +1764,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -1973,11 +1873,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -2046,11 +1941,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -2111,11 +2001,6 @@ const SUBSIDIES = [
       {
         "label": "0円バーチャルオフィスで副業・起業を支援",
         "url": "https://px.a8.net/svt/ejp?a8mat=455NVQ+15OMDU+4V0U+15PEXE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -2187,11 +2072,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -2255,11 +2135,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -2311,11 +2186,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -2434,11 +2304,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -2507,11 +2372,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -2575,11 +2435,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -2635,11 +2490,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -2711,11 +2561,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -2776,11 +2621,6 @@ const SUBSIDIES = [
       {
         "label": "0円バーチャルオフィスで副業・起業を支援",
         "url": "https://px.a8.net/svt/ejp?a8mat=455NVQ+15OMDU+4V0U+15PEXE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -2940,11 +2780,6 @@ const SUBSIDIES = [
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
         "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
       }
     ],
     "related_subsidy_ids": []
@@ -3047,11 +2882,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -3158,11 +2988,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -3266,11 +3091,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -3432,11 +3252,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -3556,11 +3371,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -3722,11 +3532,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -3834,11 +3639,6 @@ const SUBSIDIES = [
       {
         "label": "かいご畑で介護の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673499",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -3961,11 +3761,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -4079,11 +3874,6 @@ const SUBSIDIES = [
       {
         "label": "0円バーチャルオフィスで副業・起業を支援",
         "url": "https://px.a8.net/svt/ejp?a8mat=455NVQ+15OMDU+4V0U+15PEXE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -4203,11 +3993,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -4321,11 +4106,6 @@ const SUBSIDIES = [
       {
         "label": "0円バーチャルオフィスで副業・起業を支援",
         "url": "https://px.a8.net/svt/ejp?a8mat=455NVQ+15OMDU+4V0U+15PEXE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -4459,11 +4239,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -4583,11 +4358,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -4704,11 +4474,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -4821,11 +4586,6 @@ const SUBSIDIES = [
       {
         "label": "0円バーチャルオフィスで副業・起業を支援",
         "url": "https://px.a8.net/svt/ejp?a8mat=455NVQ+15OMDU+4V0U+15PEXE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -4996,11 +4756,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -5115,11 +4870,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -5221,11 +4971,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -5395,11 +5140,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -5511,11 +5251,6 @@ const SUBSIDIES = [
       {
         "label": "0円バーチャルオフィスで副業・起業を支援",
         "url": "https://px.a8.net/svt/ejp?a8mat=455NVQ+15OMDU+4V0U+15PEXE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -5633,11 +5368,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -5752,11 +5482,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -5820,11 +5545,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -5877,11 +5597,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -6000,11 +5715,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -6057,11 +5767,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -6180,11 +5885,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -6233,11 +5933,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       }
     ],
@@ -6351,11 +6046,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -6408,11 +6098,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -6532,11 +6217,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -6651,11 +6331,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -6708,11 +6383,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -6830,11 +6500,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -6903,11 +6568,6 @@ const SUBSIDIES = [
       {
         "label": "ほいく畑で保育の求人を探す",
         "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3777128&pid=892673501",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -7025,11 +6685,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -7085,11 +6740,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -7139,11 +6789,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -7201,11 +6846,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -7323,11 +6963,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -7382,11 +7017,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
@@ -7447,11 +7077,6 @@ const SUBSIDIES = [
         "type": "affiliate"
       },
       {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
-        "type": "affiliate"
-      },
-      {
         "label": "退職代行Jobsに相談する",
         "url": "https://h.accesstrade.net/sp/cc?rk=0100q2uz00owel",
         "type": "affiliate"
@@ -7503,11 +7128,6 @@ const SUBSIDIES = [
       {
         "label": "社内SE転職ナビで転職先を探す",
         "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3HMQOI+3IZO+I4NDE",
-        "type": "affiliate"
-      },
-      {
-        "label": "明光キャリアパートナーズでエンジニア転職を探す",
-        "url": "https://px.a8.net/svt/ejp?a8mat=4B8BWS+3ENKNM+5P1E+5YJRM",
         "type": "affiliate"
       },
       {
